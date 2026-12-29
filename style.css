@@ -1,9 +1,11 @@
 :root {
   --ink: #1B2430;
-  --paper: #F8E1E6;   /* CHANGED: pink background (was #FAF9F5) */
-  --accent: #5B7B7A;
-  --muted: #6B6862;
-  --rule: #E6C6CE;    /* CHANGED: pink-tinted divider lines (was #DDD9CF) */
+  --paper: #FDFBFB;   /* main background: near-white */
+  --blush: #F7EAED;   /* sidebar only; change this one to adjust the pink */
+  --accent: #2F6463;  /* links */
+  --plum: #8A3553;    /* questions and current page */
+  --muted: #5F5C58;
+  --rule: #E9DFE1;
 }
 
 * {
@@ -16,7 +18,8 @@ html {
 
 body {
   margin: 0;
-  background: var(--paper);
+  /* pink runs from the left edge of the window to the end of the sidebar */
+  background: linear-gradient(to right, var(--blush) max(280px, calc(50% - 270px)), var(--paper) 0);
   color: var(--ink);
   font-family: 'Inter', -apple-system, sans-serif;
   font-size: 16px;
@@ -311,14 +314,82 @@ body {
   font-weight: 500;
 }
 
+/* Multi-page layout: current page, intro line, selected work, jump links */
+
+.nav a[aria-current="page"] {
+  border-left-color: var(--plum);
+  font-weight: 600;
+}
+
+.section .lead {
+  font-family: 'Lora', Georgia, serif;
+  font-size: 1.9rem;
+  line-height: 1.25;
+  margin-bottom: 1.25rem;
+  text-wrap: balance;
+}
+
+.facts {
+  display: grid;
+  grid-template-columns: max-content 1fr;
+  gap: 0.35rem 1.25rem;
+  margin: 1.25rem 0 0;
+  font-size: 0.95rem;
+}
+
+.facts dt { color: var(--muted); }
+.facts dd { margin: 0; }
+
+.section .venues { margin-bottom: 1.75rem; }
+
+.work { margin-bottom: 2.25rem; }
+
+.section .question {
+  font-family: 'Lora', Georgia, serif;
+  font-size: 1.25rem;
+  line-height: 1.35;
+  color: var(--plum);
+  margin-bottom: 0.4rem;
+}
+
+.work:last-child { margin-bottom: 0; }
+
+.work h3 {
+  font-size: 1rem;
+  font-weight: 600;
+  margin: 0 0 0.3rem;
+}
+
+.work p {
+  font-size: 0.95rem;
+  margin-bottom: 0.3rem;
+}
+
+.jump {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem 1.25rem;
+  font-size: 0.9rem;
+  margin-bottom: 2rem !important;
+}
+
 /* Responsive */
 
 @media (max-width: 800px) {
+  body {
+    background: var(--paper);
+  }
+
+  .section .lead {
+    font-size: 1.55rem;
+  }
+
   .layout {
     flex-direction: column;
   }
 
   .sidebar {
+    background: var(--blush);
     width: 100%;
     border-right: none;
     border-bottom: 1px solid var(--rule);
@@ -339,6 +410,10 @@ body {
     border-left: none;
     padding-left: 0;
     border-bottom: 2px solid transparent;
+  }
+
+  .nav a[aria-current="page"] {
+    border-bottom-color: var(--plum);
   }
 
   .nav a:hover {

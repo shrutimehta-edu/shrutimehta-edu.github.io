@@ -3,7 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Shruti Mehta | PhD Candidate | Learning Sciences & Technologies | University of Pennsylvania</title>
+<title>Shruti Mehta | Learning Sciences &amp; AI in Education | University of Pennsylvania</title>
+<meta name="description" content="Shruti Mehta is a PhD candidate at the University of Pennsylvania who studies how people learn online and with AI.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,500;0,600;1,400&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
@@ -15,22 +16,18 @@
 
   <header class="sidebar">
     <div class="sidebar-inner">
-      <!-- CHANGED: removed a stray "<" before this image tag -->
       <img src="shruti_headshot.png" alt="Shruti Mehta" class="headshot">
       <h1 class="name">Shruti Mehta</h1>
       <p class="tagline">PhD Candidate, Learning Sciences and Technologies — University of Pennsylvania</p>
 
       <nav class="nav">
-        <a href="#about">About</a>
-        <a href="#news">News</a>   <!-- NEW: News tab -->
-        <a href="#education">Education</a>
-        <a href="#research">Research &amp; Publications</a>
-        <a href="#awards">Awards &amp; Funding</a>
-        <a href="#service">Service &amp; Mentoring</a>
-        <a href="#contact">Contact</a>
+        <a href="index.html" aria-current="page">Home</a>
+        <a href="publications.html">Publications</a>
+        <a href="experience.html">Experience</a>
+        <a href="index.html#news">News</a>
+        <a href="index.html#contact">Contact</a>
       </nav>
 
-      <!-- CHANGED: LinkedIn and Google Scholar now link to real profiles (were "#") -->
       <div class="sidebar-footer">
         <a href="mailto:shrmeh@upenn.edu">shrmeh@upenn.edu</a>
         <a href="https://www.linkedin.com/in/shruti-mehta-19466121a/" target="_blank" rel="noopener">LinkedIn</a>
@@ -43,7 +40,8 @@
 
     <section id="about" class="section">
       <h2>About</h2>
-       <p>
+      <p class="lead">I study how people learn online and with AI, and whether AI tutors actually teach well.</p>
+      <p>
     I'm a PhD Candidate in Learning Sciences and Technologies at the University
     of Pennsylvania's Graduate School of Education, where I work in the
     <a href="https://www.gse.upenn.edu/our-expertise/artificial-intelligence-education-lab" target="_blank" rel="noopener">AIED Lab</a>
@@ -53,20 +51,110 @@
     massive open online courses (MOOCs) and AI-based instructional systems,
     using statistical and machine learning methods to understand how people
     learn in K-12 and workforce settings.
-    </p>
+      </p>
+      <p>I expect to complete my PhD in June 2027.</p>
+      <dl class="facts">
+        <dt>Methods</dt>
+        <dd>Learning analytics, mixed-effects models, LLM evals</dd>
+        <dt>Tools</dt>
+        <dd>R, Python, SQL</dd>
+      </dl>
     </section>
 
-    <!-- NEW: News section with twinkling stars. To add news, copy one <li> block,
-         paste it at the top of the list, and edit the date and text. -->
+    <section id="work" class="section">
+      <h2>Areas of Work</h2>
+      <p class="venues">
+        My work and collaborations have been published or are in press in venues including
+        <em>Computers &amp; Education</em>, the <em>Journal of Learning Analytics</em>,
+        Learning @ Scale, AIED, and AIME-Con.
+      </p>
+
+      <div class="work">
+        <h3>AI as a Teaching Partner</h3>
+        <p class="question">Can AI chatbots teach, not just answer?</p>
+        <p>
+          We compared ChatGPT, Gemini, and DeepSeek as programming tutors, scored by human judges.
+          ChatGPT and Gemini came out ahead overall.
+        </p>
+        <a class="pub-link" href="publications.html#teaching-partner">Publications →</a>
+      </div>
+
+      <div class="work">
+        <h3>Small and Local LLMs</h3>
+        <p class="question">Are small, private AI models ready to tutor?</p>
+        <p>
+          Small models can run locally, which lowers cost and protects student data. In our
+          middle-school math tests they were not ready yet: they often sounded fluent while
+          getting the math wrong. I co-led this work with Talita de Paula
+          Cypriano de Souza, working with student researchers. Featured in
+          <a href="https://www.gse.upenn.edu/news/penn-gse-students-explore-potential-and-limitations-ai-tutors" target="_blank" rel="noopener">Penn GSE News</a>.
+        </p>
+        <a class="pub-link" href="publications.html#small-llms">Publications →</a>
+      </div>
+
+      <div class="work">
+        <h3>Student Engagement in MOOCs</h3>
+        <p class="question">What keeps online learners engaged?</p>
+        <p>
+          Interesting but off-topic details in online courses went along with more time spent and
+          more modules completed, with no significant difference in performance.
+        </p>
+        <a class="pub-link" href="publications.html#moocs">Publications →</a>
+      </div>
+
+      <div class="work">
+        <h3>Role-Play for Ethics Education</h3>
+        <p class="question">How do future engineers learn to weigh ethics?</p>
+        <p>
+          We design role-play case studies on the ethical, social, and environmental sides of
+          everyday technology, such as e-scooters on campus.
+        </p>
+        <a class="pub-link" href="publications.html#role-play">Publications →</a>
+      </div>
+    </section>
+
+    <!-- To add news: copy one <li>...</li> block, paste it at the top of the
+         list, and edit the date and text. Keep about seven items here. -->
     <section id="news" class="section">
       <h2>News</h2>
-      <!-- CHANGED: added exact dates and put items newest first -->
       <ul class="news-list">
         <li>
           <span class="news-star" aria-hidden="true">⭐</span>
           <div>
+            <span class="news-date">Dec 22, 2026</span>
+            Penn GSE News featured our studies of small language models as math tutors:
+            <a href="https://www.gse.upenn.edu/news/penn-gse-students-explore-potential-and-limitations-ai-tutors" target="_blank" rel="noopener">Penn GSE Students Explore the Potential and Limitations of AI Tutors</a>.
+          </div>
+        </li>
+        <li>
+          <span class="news-star" aria-hidden="true">⭐</span>
+          <div>
+            <span class="news-date">Nov 30–Dec 4, 2026</span>
+            Our paper "<a href="https://learninganalytics.upenn.edu/ryanbaker/ICCE2026_Camera-ready_sm3.pdf" target="_blank" rel="noopener">Seductive Details in Video Lectures</a>"
+            was part of <a href="https://icce2026.csse.canterbury.ac.nz/" target="_blank" rel="noopener">ICCE 2026</a> in Christchurch, New Zealand.
+          </div>
+        </li>
+        <li>
+          <span class="news-star" aria-hidden="true">⭐</span>
+          <div>
+            <span class="news-date">Nov 2026</span>
+            Awarded the Horace Janney Fellowship at the University of Pennsylvania.
+          </div>
+        </li>
+        <li>
+          <span class="news-star" aria-hidden="true">⭐</span>
+          <div>
+            <span class="news-date">Nov 2026</span>
+            Organized a symposium selected for the
+            <a href="https://www.aera.net/Events-Meetings/Annual-Meeting/2027-Annual-Meeting" target="_blank" rel="noopener">2027 AERA Annual Meeting</a> in Toronto, April 14–18:
+            "Beyond Plugg-ed Boundaries: Small Language Models and Local AI for Pedagogical Practice."
+          </div>
+        </li>
+        <li>
+          <span class="news-star" aria-hidden="true">⭐</span>
+          <div>
             <span class="news-date">Oct 19, 2026</span>
-            Presenting work in progress "Learner Engagement in MOOCs: Insights from Global South" at Penn's
+            Presented work in progress, "Learner Engagement in MOOCs: Insights from Global South," at Penn's
             <a href="https://www.pop.upenn.edu/" target="_blank" rel="noopener">Population Studies Center</a>.
           </div>
         </li>
@@ -74,8 +162,9 @@
           <span class="news-star" aria-hidden="true">⭐</span>
           <div>
             <span class="news-date">Oct 5–7, 2026</span>
-            Presenting at <a href="https://aclanthology.org/venues/aimecon/" target="_blank" rel="noopener">AIME-Con 2026</a>,
-            the NCME Artificial Intelligence in Measurement and Education Conference, in Pittsburgh.
+            Presented at AIME-Con 2026 in Pittsburgh. Two papers on small language models as math tutors are in the proceedings:
+            <a href="https://aclanthology.org/2026.aimecon-main.67/" target="_blank" rel="noopener">Socratic dialogue</a> and
+            <a href="https://aclanthology.org/2026.aimecon-wip.51/" target="_blank" rel="noopener">decimal arithmetic</a>.
           </div>
         </li>
         <li>
@@ -87,279 +176,7 @@
         </li>
       </ul>
     </section>
-    <!-- END of new News section -->
 
-    <section id="education" class="section">
-      <h2>Education</h2>
-      <div class="entry">
-        <div class="entry-header">
-          <h3>PhD Candidate, Learning Sciences and Technologies</h3>
-          <span class="entry-date">Sept 2023 — June 2027 (expected)</span>
-        </div>
-        <p class="entry-org">University of Pennsylvania, Graduate School of Education</p>
-        <p class="entry-detail">
-          Coursework: Regression Analysis; Feature Engineering for Learning Analytics;
-          Educational Data Mining; Social Network Analysis; Quasi-Experimental Design;
-          Quantitative Ethnography / Epistemic Network Analysis.
-        </p>
-      </div>
-
-      <div class="entry">
-        <div class="entry-header">
-          <h3>M.A., Society and Culture</h3>
-        </div>
-        <p class="entry-org">Indian Institute of Technology, Gandhinagar</p>
-      </div>
-
-      <div class="entry">
-        <div class="entry-header">
-          <h3>B.Ed., Education</h3>
-        </div>
-        <p class="entry-org">University of Delhi</p>
-      </div>
-
-      <div class="entry">
-        <div class="entry-header">
-          <h3>B.S., Mathematics</h3>
-        </div>
-        <p class="entry-org">University of Delhi</p>
-      </div>
-    </section>
-
-    <section id="research" class="section">
-      <h2>Research Projects &amp; Publications</h2>
-      <p class="project-summary">My research is organized around four projects: </p>
- 
-      <div id="moocs" class="project">
-      <h3 class="project-title">Student Engagement in MOOCs</h3>
-      <p class="project-summary">
-        How course design and social interaction shape learner engagement in
-        MOOCs and video-based learning, from discussion forums to the
-        placement of interesting but irrelevant "seductive details" in lectures.
-      </p>
-      <ul class="pubs">
-        <li>
-          <span class="pub-title">Seductive Details in Video Lectures: Examining the Effects of Placement on Learner Engagement</span>
-          <span class="pub-authors"><strong>Mehta, S.</strong>, Wong, A., Mills, C., Baker, R. S., &amp; Isotani, S. (2026)</span>
-          <span class="pub-venue">Proceedings of the 34th International Conference on Computers in Education (ICCE)</span>
-          <a class="pub-link" href="https://learninganalytics.upenn.edu/ryanbaker/ICCE2026_Camera-ready_sm3.pdf" target="_blank" rel="noopener">PDF</a>
-        </li>
-        <li>
-          <span class="pub-title">Seductive Details in MOOCs: Distraction or Engagement?</span>
-          <span class="pub-authors"><strong>Mehta, S.</strong>, Baker, R. S., Barany, A., Vanacore, K., Andres, J., Butt, S., &amp; Chi, J. (2026)</span>
-          <span class="pub-venue">Annual Meeting of the American Educational Research Association (AERA), Los Angeles, CA</span>
-          <a class="pub-link" href="https://www.researchgate.net/profile/Ryan-Baker-2/publication/401086351_Seductive_Details_in_MOOCs_Distraction_or_Engagement/links/699c64b312f837212a1dd82c/Seductive-Details-in-MOOCs-Distraction-or-Engagement.pdf" target="_blank" rel="noopener">PDF</a>
-        </li>
-        <li>
-          <span class="pub-title">Do MOOC Conversations Matter? Investigating the Role of Social Presence and Course-Relevant Discussion in Career Advancement</span>
-          <span class="pub-authors"><strong>Mehta, S.</strong>, Srivastava, N., Liu, X., Vanacore, K., &amp; Baker, R. S. (2025)</span>
-          <span class="pub-venue">Proceedings of the Twelfth ACM Conference on Learning @ Scale (L@S '25), 236–240</span>
-          <a class="pub-link" href="https://dl.acm.org/doi/pdf/10.1145/3698205.3733930" target="_blank" rel="noopener">PDF</a>
-        </li>
-      </ul>
-      </div>
- 
-      <div id="teaching-partner" class="project">
-      <h3 class="project-title">AI as a Teaching Partner</h3>
-      <p class="project-summary">
-        Whether large language models can teach using established pedagogical
-        strategies such as examples, analogies, and Socratic questioning, and
-        what generative AI means for K-12 classrooms.
-      </p>
-      <ul class="pubs">
-        <li>
-          <span class="pub-title">Can AI be a Teaching Partner? Evaluating ChatGPT, Gemini, and DeepSeek across Three Teaching Strategies</span>
-          <span class="pub-authors">de Souza, T. P. C., <strong>Mehta, S.</strong>, Uema, M. A., de Paula, L. B., &amp; Isotani, S. (under review)</span>
-          <a class="pub-link" href="https://arxiv.org/pdf/2603.26673" target="_blank" rel="noopener">Preprint (PDF)</a>
-        </li>
-        <li>
-          <span class="pub-title">Generative AI Disruption in K-12 Education: Balancing Skepticism and Opportunity</span>
-          <span class="pub-authors"><strong>Mehta, S.</strong> (2026)</span>
-          <span class="pub-venue">Annual Meeting of the American Educational Research Association (AERA), Los Angeles, CA</span>
-          <a class="pub-link" href="https://www.researchgate.net/profile/Shruti-Mehta-12/publication/411065391_Generative_AI_Disruption_in_K-12_Education_Balancing_Skepticism_and_Opportunity/links/6a6d3e6bb0f5ac1f8eca0aba/Generative-AI-Disruption-in-K-12-Education-Balancing-Skepticism-and-Opportunity.pdf" target="_blank" rel="noopener">PDF</a>
-        </li>
-      </ul>
-      </div>
- 
-      <div id="small-llms" class="project">
-      <h3 class="project-title">Small and Local LLMs</h3>
-      <p class="project-summary">
-        Whether small, open-weight language models that run locally can tutor
-        effectively, offering a lower-cost, privacy-preserving option for
-        schools with limited resources.
-      </p>
-      <ul class="pubs">
-        <li>
-          <span class="pub-title">Can Small Language Models Teach Effectively? Evaluating Explanations and Analogies Strategies</span>
-          <span class="pub-authors">Mei, S., Meng, F., Chen, S., <strong>Mehta, S.</strong>, de Souza, T. P. C., &amp; Isotani, S. (2026)</span>
-          <span class="pub-venue">Workshop on Small Language Models for Education (SLM4ED) @ Festival of Learning 2026</span>
-          <a class="pub-link" href="https://slm4ed-workshop.github.io/papers/paper5.pdf" target="_blank" rel="noopener">PDF</a>
-        </li>
-      </ul>
-      </div>
- 
-      <div id="role-play" class="project">
-      <h3 class="project-title">Role-Play for Ethics Education</h3>
-      <p class="project-summary">
-        Designing role-play case studies that help engineering and computing
-        students reason about the ethical, social, and environmental sides of
-        everyday technology. Conducted at the TRAILS Lab, George Mason University.
-      </p>
-      <ul class="pubs">
-        <li>
-          <span class="pub-title">Teaching Multidimensional Ethical Decision-Making Through a Role-Play Case Study</span>
-          <span class="pub-authors"><strong>Mehta, S.</strong>, Hingle, A., &amp; Johri, A. (2023)</span>
-          <span class="pub-venue">2023 IEEE Frontiers in Education Conference (FIE), 1–6</span>
-          <a class="pub-link" href="https://par.nsf.gov/servlets/purl/10504070" target="_blank" rel="noopener">PDF</a>
-        </li>
-        <li>
-          <span class="pub-title">Teaching Sustainability Through a Role-Play Case Study of E-Scooter Use on College Campuses</span>
-          <span class="pub-authors"><strong>Mehta, S.</strong>, Hingle, A., &amp; Johri, A. (2023)</span>
-          <span class="pub-venue">51st Annual Conference of the European Society for Engineering Education (SEFI 2023)</span>
-          <a class="pub-link" href="https://doi.org/10.21427/ezxc-6m65" target="_blank" rel="noopener">DOI</a>
-        </li>
-      </ul>
-      </div>
- 
-      <div id="other" class="project">
-      <h3 class="project-title">Other Collaborations</h3>
-      <ul class="pubs">
-        <li>
-          <span class="pub-title">Downshifting: The Nuanced Antecedents of Seeking Easier Content</span>
-          <span class="pub-authors">Vanacore, K., Barany, A., <strong>Mehta, S.</strong>, Ocumpaugh, J., Baker, R. S., Al Nahin Ch, N., Kuvar, V., &amp; Mills, C. (2025)</span>
-          <span class="pub-venue">Proceedings of the International Conference of the Learning Sciences (ICLS 2025), 637–645</span>
-          <a class="pub-link" href="https://repository.isls.org/bitstream/1/11787/1/ICLS2025_637-645.pdf" target="_blank" rel="noopener">PDF</a>
-        </li>
-        <li>
-          <span class="pub-title">ChatGPT for Education Research: Exploring the Potential of Large Language Models for Qualitative Codebook Development</span>
-          <span class="pub-authors">Barany, A., Nasiar, N., Porter, C., Zambrano, A. F., Andres, A., Bright, D., Choi, J., Gao, S., Giordano, C., Liu, X., <strong>Mehta, S.</strong>, Shah, M., Zhang, J., &amp; Baker, R. S. (2024)</span>
-          <span class="pub-venue">International Conference on Artificial Intelligence in Education (AIED 2024)</span>
-          <a class="pub-link" href="https://doi.org/10.1007/978-3-031-64299-9_10" target="_blank" rel="noopener">DOI</a>
-        </li>
-        <li>
-          <span class="pub-title">Epistemic Association Rule Networks: Incorporating Association Rule Mining into the Quantitative Ethnography Toolbox</span>
-          <span class="pub-authors">Zambrano, A. F., Baker, R. S., <strong>Mehta, S.</strong>, &amp; Barany, A. (2024)</span>
-          <span class="pub-venue">International Conference on Quantitative Ethnography (ICQE 2024)</span>
-          <a class="pub-link" href="https://learninganalytics.upenn.edu/ryanbaker/paper_588.pdf" target="_blank" rel="noopener">PDF</a>
-        </li>
-        <li>
-          <span class="pub-title">A New Reflective Thinking Framework to Improve Project-Based Learning of Undergraduate Engineering Students</span>
-          <span class="pub-authors">Satheesan, N. C., <strong>Mehta, S.</strong>, Joshi, R., Ayyappan, C., Devi, M. P., Kumar, P., et al. (2023)</span>
-          <span class="pub-venue">International Conference on Best Innovative Teaching Strategies (BITS-ICON 2023)</span>
-          <a class="pub-link" href="https://www.researchgate.net/profile/As-Jalandharachari-2/publication/398953430_Redesigning_the_Content_in_Line_with_STEAM_Education_and_Achievement_in_Mathematics_Creative_Pedagogical_Approach_at_School_Level/links/69496ed0a1fd0179890a4bb1/Redesigning-the-Content-in-Line-with-STEAM-Education-and-Achievement-in-Mathematics-Creative-Pedagogical-Approach-at-School-Level.pdf#page=320" target="_blank" rel="noopener">PDF</a>
-        </li>
-      </ul>
-      </div>
-    </section>
- 
-    <section id="teaching-experience" class="section">
-      <h2>Teaching Experience</h2>
- 
-      <div class="entry">
-        <div class="entry-header">
-          <h3>Teaching Assistant, Adaptive Learning Systems</h3>
-          <span class="entry-date">Summer 2026</span>
-        </div>
-        <p class="entry-org">University of Pennsylvania</p>
-        <!-- CHANGED: fixed typo "an graduate" to "a graduate" -->
-        <p class="entry-detail">Supported a graduate course on adaptive and AI-driven learning systems.</p>
-      </div>
- 
-      <div class="entry">
-        <div class="entry-header">
-          <h3>Teaching Assistant, Introduction to Philosophy (undergraduate)</h3>
-          <span class="entry-date">Aug 2019 — March 2021</span>
-        </div>
-        <p class="entry-org">IIT Gandhinagar</p>
-      </div>
- 
-      <div class="entry">
-        <div class="entry-header">
-          <h3>Middle School Mathematics Teacher</h3>
-          <span class="entry-date">Aug 2018 — Feb 2019</span>
-        </div>
-        <p class="entry-org">GGSSS, Kirti Nagar, New Delhi, India</p>
-        <p class="entry-detail">
-          Taught K-12 mathematics, building foundational classroom experience
-          that informs current research on AI-supported mathematics instruction.
-        </p>
-      </div>
-    </section>
-
-    <section id="awards" class="section">
-      <h2>Awards &amp; Funding</h2>
-
-      <div class="entry">
-        <div class="entry-header">
-          <h3>Penn AI Fellowship</h3>
-          <span class="entry-date">2026 — 2027</span>
-        </div>
-        <p class="entry-org">University of Pennsylvania</p>
-      </div>
-
-      <div class="entry">
-        <div class="entry-header">
-          <h3>Dr. Norman A. Newberg Endowment Fellowship</h3>
-          <span class="entry-date">2025 — 2026</span>
-        </div>
-        <p class="entry-org">University of Pennsylvania</p>
-      </div>
-
-      <div class="entry">
-        <div class="entry-header">
-          <h3>Dean's Fellowship</h3>
-          <span class="entry-date">2023 — Present</span>
-        </div>
-        <p class="entry-org">University of Pennsylvania</p>
-      </div>
-
-      <div class="entry">
-        <div class="entry-header">
-          <h3>President's Fellowship</h3>
-          <span class="entry-date">Spring 2023</span>
-        </div>
-        <p class="entry-org">George Mason University</p>
-      </div>
-
-      <div class="entry">
-        <div class="entry-header">
-          <h3>Academic Excellence Scholarship</h3>
-          <span class="entry-date">2018</span>
-        </div>
-        <p class="entry-org">University of Delhi</p>
-      </div>
-    </section>
-
-    <section id="service" class="section">
-      <h2>Service &amp; Mentoring</h2>
-
-      <p>
-        Supervised 15 master's students in the LLM Context and AI Unplugged research
-        groups, Center for AI in Education, University of Pennsylvania.
-      </p>
-
-      <ul>
-        <li>Student Reviewer — Frontiers in Education (FIE) 2023, SEFI 2023, ISLS 2026, AIEd 2026</li>
-        <li>Project and lab management contributions, Center for AI in Education, University of Pennsylvania</li>
-        <li>Participant, Research Advisory Committee (RAC), University of Pennsylvania GSE, 2023–present</li>
-        <li>Member, Penn Graduate Consulting Club (PGCC)</li>
-        <li>Volunteer, ROPIO NGO, New Delhi, India, 2019</li>
-      </ul>
-    </section>
-
-    <!-- CHANGED: Certifications was left outside any section when Skills was
-         removed, which broke the page structure. It now has its own section. -->
-    <section id="certifications" class="section">
-      <h2>Certifications</h2>
-      <div class="entry">
-        <p class="entry-detail">
-          Central Teaching Eligibility Test (CTET), Government of India, 2018 ·
-          Strategic Management, King's College London, 2017.
-        </p>
-      </div>
-    </section>
-
-    <!-- CHANGED: Google Scholar link below now points to your profile (was "#") -->
     <section id="contact" class="section">
       <h2>Contact</h2>
       <p>
@@ -369,9 +186,9 @@
       </p>
     </section>
 
+
     <footer class="page-footer">
-      <!-- CHANGED: updated date -->
-      <p>Last updated October 2026.</p>
+      <p>Last updated December 2026.</p>
     </footer>
 
   </main>
