@@ -85,6 +85,21 @@ body {
   color: var(--accent);
 }
 
+/* Experience heading with Research and Teaching under it */
+.nav-group {
+  display: flex;
+  flex-direction: column;
+  gap: 0.45rem;
+}
+
+.nav-label {
+  font-size: 0.92rem;
+  color: var(--muted);
+  padding-left: calc(0.7rem + 2px);
+}
+
+.nav-group a { margin-left: 0.9rem; }
+
 .sidebar-footer {
   display: flex;
   flex-direction: column;
@@ -405,6 +420,14 @@ body {
     flex-wrap: wrap;
     gap: 1rem;
   }
+
+  .nav-group {
+    flex-direction: row;
+    gap: 1rem;
+  }
+
+  .nav-label { display: none; }
+  .nav-group a { margin-left: 0; }
 
   .nav a {
     border-left: none;
